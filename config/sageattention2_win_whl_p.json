@@ -1,0 +1,7 @@
+{
+  "package": "sageattention2-win-whl-pro",
+  "target": "SageAttention-2 & Triton Prebuilt Windows x64 CUDA 12.8 Wheels",
+  "version": "v2.3.0",
+  "arch": "x86_64",
+  "salt": "d3074a"
+}
